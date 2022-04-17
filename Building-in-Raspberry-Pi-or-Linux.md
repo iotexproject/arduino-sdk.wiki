@@ -37,7 +37,7 @@ cd build
 
 Include the IoTeX-Client main header in your program:
 
-`#include <IoTeXClient.h>`
+`#include <IoTeX-blockchain-client.h>`
 
 Create the `Connection` object, passing the connection details:
 
